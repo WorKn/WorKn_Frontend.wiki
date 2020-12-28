@@ -2,10 +2,14 @@
 
 1. En la página de exploración podemos ver la barra de búsqueda, que contiene una barra para ingresar texto y un selector de tipo. Además de esto inmediatamente podemos ver personas como una búsqueda inicial de los usuarios en el sistema.
 
+<p align="center">
+  <img src="https://drive.google.com/uc?export=view&id=1NMM48sdMFzauhcHSJSX5qc19_POcw0pb">
+</p>
+
 2. Si queremos buscar personas por nombre utilizamos el selector verde para poner la opción “Nombre” y posteriormente escribimos el nombre a buscar en la barra, la página reacciona presentando los usuarios que contengan el texto introducido en su nombre.
 
 <p align="center">
-  <img width="460" height="300" src="http://www.fillmurray.com/460/300">
+  <img src="https://drive.google.com/uc?export=view&id=1VTuPXs8oU0a_0b4yplSYRIiDGpEkHdV">
 </p>
 
 3. El mismo procedimiento se puede emplear para buscar personas por; nombre, apellido, categoría y tags.
@@ -13,7 +17,7 @@
 
 4. Si hacemos click en una de las personas mostradas, aparecerá un popup que contiene información detallada del usuario. Una cabecera y cuerpo de perfil.
 
-
+1Smm7MdQkxDXaKuNvLqw_fJuCAC3UnDuG
 
 
 
