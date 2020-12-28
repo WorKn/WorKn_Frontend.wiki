@@ -183,7 +183,7 @@ a. Cambiar contraseña:
   <img src="https://drive.google.com/uc?export=view&id=13mUUUd6jBEBQpZ0qnCFJHzClPiOL22D1">
 </p>
 
-b. Manejar ofertas: este botón nos redirige a la página de manejo de ofertas (Ver Página de manejo de ofertas para más detalles)
+b. Manejar ofertas: este botón nos redirige a la página de manejo de ofertas [(Ver Página de manejo de ofertas para más detalles)](https://github.com/WorKn/WorKn_Frontend/wiki/Manejo-de-ofertas)
 
 <p align="center">
   <img src="https://drive.google.com/uc?export=view&id=1pXvMIPmbxnYhuFt2AXzOaCwh5mC-BLhY">
