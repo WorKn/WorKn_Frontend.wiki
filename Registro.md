@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=186UF-FqpUXPXynLBtZWWjtgELQcxRTru" alt="Seleccionar tipo de usuario" width="500"/>
+  <img src="https://i.imgur.com/fU4sJmS.png" alt="Seleccionar tipo de usuario" width="500"/>
 </p>
 
 Al iniciar el proceso de registro de usuario, lo primero que se le preguntará es si desea acceder como un individuo o como una persona propietaria de una organización o empresa, botón de “Persona” y “Empresa” respectivamente.
