@@ -16,7 +16,7 @@ Debajo se encuentra el botón de “Inicia sesión” que, en caso de que ya pos
 Al hacer clic en el botón “Siguiente”, se continuará con el proceso de registro.
 
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=14KdkIqbCX2z859h6ZvVOqTsg7wVRU2SJ" alt="Seleccionar tipo de usuario" width="800"/>
+  <img src="https://i.imgur.com/JSP5bkM.png" alt="Seleccionar tipo de usuario" width="800"/>
 </p>
 
 Finalmente, deberá seleccionar cómo usará la plataforma o qué tipo de usuario será:
