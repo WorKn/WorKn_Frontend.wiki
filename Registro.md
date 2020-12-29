@@ -28,7 +28,7 @@ Luego que se seleccione el tipo de usuario, haga clic en el botón de “Regíst
 ## Empresa
 
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1Q0rOgVZMCAuS402CL8mimr6e4FgIK8a1" alt="Seleccionar tipo de usuario" width="800"/>
+  <img src="https://i.imgur.com/RO65IfI.png" alt="Seleccionar tipo de usuario" width="800"/>
 </p>
 
 El proceso de registro para una empresa inicia creando la cuenta de la persona que será el administrador o, como denominamos en Workn, el “Propietario” de dicha empresa u organización. 
