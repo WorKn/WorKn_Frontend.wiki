@@ -7,7 +7,7 @@ Al iniciar el proceso de registro de usuario, lo primero que se le preguntará e
 ## Persona
 
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1etEe9OCoPXrXXA2QlWB1iMNXGbcTXVsf" alt="Seleccionar tipo de usuario" width="800"/>
+  <img src="https://i.imgur.com/RO65IfI.png" alt="Seleccionar tipo de usuario" width="800"/>
 </p>
 
 Al iniciar el proceso de registro como una persona solo se requerirá información básica de usuario como su nombre, apellido, una dirección de correo electrónica válida, una contraseña (de 8 caracteres mínimo) que será utilizada para su proceso de autenticación, y su fecha de nacimiento, la cual que es necesaria para validar si el usuario tiene la edad mínima para utilizar las funcionalidades de la plataforma (16 años).
