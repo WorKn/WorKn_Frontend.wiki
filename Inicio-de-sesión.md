@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://drive.google.com/uc?export=view&id=1teZSZ1zifnklEuwcpmLdDngx-_uWBEWU" alt="Seleccionar tipo de usuario" width="500"/>
 </p>
+
 ***
 
 La página de inicio de sesión es común para todos los tipos de usuarios, en esta cada uno podrá ingresar sus credenciales para ser autenticados por la plataforma y poder utilizar las funcionalidades que esta ofrece.
