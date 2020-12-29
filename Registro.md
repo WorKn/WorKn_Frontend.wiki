@@ -44,18 +44,18 @@ El proceso de registro de una persona que haya sido invitada para formar parte d
 1. Dirigirse a su bandeja de entrada de correo electrónico y localizar el email de invitación:
 
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1_vVOYqPwKTzKDUHvspLuSWlcV7Lfscmq" alt="Seleccionar tipo de usuario" width="500"/>
+  <img src="https://i.imgur.com/0lD84rC.png" alt="Seleccionar tipo de usuario" width="500"/>
 </p>
 
 2. Abrir el correo previamente identificado y hacer clic en el botón “Aceptar invitación”:
 
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1y7w4NuZaa8iUtLZ2GHXnx6C2y_VtYOjv" alt="Seleccionar tipo de usuario" width="600"/>
+  <img src="https://i.imgur.com/fuxXIpT.png" alt="Seleccionar tipo de usuario" width="600"/>
 </p>
 
 3. Llenar el formulario de registro con su información y hacer clic en siguiente:
 
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1dCD7ZY4ePDlDKZ7FN4ixsrGvy4yb7vO2" alt="Seleccionar tipo de usuario" width="800"/>
+  <img src="https://i.imgur.com/h6rCQUI.png" alt="Seleccionar tipo de usuario" width="800"/>
 </p>
 
