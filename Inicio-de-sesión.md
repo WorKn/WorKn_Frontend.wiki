@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1teZSZ1zifnklEuwcpmLdDngx-_uWBEWU" alt="Seleccionar tipo de usuario" width="800"/>
+  <img src="https://i.imgur.com/QVeNQW3.png" alt="Seleccionar tipo de usuario" width="800"/>
 </p>
 
 ***
