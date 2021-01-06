@@ -13,15 +13,15 @@ Desarrollado en la República Dominicana, S.D.
 
 <p align="center">
 <a href="https://www.facebook.com/">
-<img src="https://imgur.com/XL6Cvrz.png" alt="icon" width="100"/>
+<img src="https://imgur.com/XL6Cvrz.png" alt="icon" width="65"/>
 </a>
 
 <a href="https://twitter.com/">
-<img src="https://imgur.com/3mO0prt.png" alt="icon" width="100"/>
+<img src="https://imgur.com/3mO0prt.png" alt="icon" width="65"/>
 </a>
 
 <a href="https://www.instagram.com/">
-<img src="https://imgur.com/uxM8asb.png" alt="icon" width="100"/>
+<img src="https://imgur.com/uxM8asb.png" alt="icon" width="65"/>
 </a>
 
 </p>
