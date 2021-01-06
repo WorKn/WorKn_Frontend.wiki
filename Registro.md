@@ -7,7 +7,7 @@ Al iniciar el proceso de registro de usuario, lo primero que se le preguntará e
 ## Persona
 
 <p align="center">
-  <img src="https://i.imgur.com/IvzgPPB.png" alt="Seleccionar tipo de usuario" width="800"/>
+  <img src="https://i.imgur.com/ywEaLZ0.png" alt="Seleccionar tipo de usuario" width="800"/>
 </p>
 
 Al iniciar el proceso de registro como una persona solo se requerirá información básica de usuario como su nombre, apellido, una dirección de correo electrónica válida, una contraseña (de 8 caracteres mínimo) que será utilizada para su proceso de autenticación, y su fecha de nacimiento, la cual que es necesaria para validar si el usuario tiene la edad mínima para utilizar las funcionalidades de la plataforma (16 años).
@@ -28,7 +28,7 @@ Luego que se seleccione el tipo de usuario, haga clic en el botón de “Regíst
 ## Empresa
 
 <p align="center">
-  <img src="https://i.imgur.com/RO65IfI.png" alt="Seleccionar tipo de usuario" width="800"/>
+  <img src="https://i.imgur.com/srpeKF5.png" alt="Seleccionar tipo de usuario" width="800"/>
 </p>
 
 El proceso de registro para una empresa inicia creando la cuenta de la persona que será el administrador o, como denominamos en Workn, el “Propietario” de dicha empresa u organización. 
