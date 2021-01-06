@@ -1,8 +1,9 @@
 La página de le permite ver de manera rápida y sencilla las interacciones que estén vinculadas al usuario, dichas interacciones están divididas en 3 grupos: “Interesados en ti”, “Demostraste interés” y “matches”
 **Vista de aplicante**
 1. Al entrar a la página de resumen, puede ver 3 clasificaciones. En caso de no tener ninguna interacción hasta el momento notará que los 3 grupos se encuentran vacíos.
+<p align = "center">
   <img width="600" height="300" src="https://i.imgur.com/KXVcV6W.png">
-
+</p>
 
 2. Cada grupo vacío le dará una pista de que hacer para tener interacciones y que sean agregadas a su resumen. 
   <img width="600" height="300" src="https://i.imgur.com/DMr7hVG.png">
