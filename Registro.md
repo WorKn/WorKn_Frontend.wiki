@@ -25,6 +25,34 @@ Finalmente, deberá seleccionar cómo usará la plataforma o qué tipo de usuari
 
 Luego que se seleccione el tipo de usuario, haga clic en el botón de “Regístrate” y será registrado, autenticado automáticamente en la plataforma y redirigido a la página de edición de perfil de usuario. (**Ver [Edición de perfil de usuario](https://github.com/WorKn/WorKn_Frontend/wiki/Edici%C3%B3n-de-perfil-de-usuario) para más detalles**)
 
+### Registro con Google
+
+Alternamente, puede registrar su usuario utilizando cómo método de autenticación su cuenta de Google. Esto servirá para posteriormente poder acceder a la plataforma por este medio.
+
+1. Primero, haga clic en el botón de "Acceda con Google":
+
+<p align="center">
+  <img src="https://i.imgur.com/rAcmBFL.png" alt="img" width="500"/>
+</p>
+
+2. Seleccione el tipo de usuario "Persona":
+
+<p align="center">
+  <img src="https://i.imgur.com/4aaB2zp.png" alt="img" width="500"/>
+</p>
+
+3. Seleccione la cuenta con la cuál desee completar el proceso de autenticación:
+
+<p align="center">
+  <img src="https://i.imgur.com/1KfzUZF.png" alt="img" width="700"/>
+</p>
+
+4. Coloque la información faltante, en este caso su fecha de nacimiento y el tipo de usuario (aplicante u ofertante), y presione el botón "Siguiente":
+
+<p align="center">
+  <img src="https://i.imgur.com/1oLBteJ.png" alt="img" width="900"/>
+</p>
+
 ## Empresa
 
 <p align="center">
@@ -36,6 +64,34 @@ El proceso de registro para una empresa inicia creando la cuenta de la persona q
 El formulario de registro es muy similar al de una persona, se requerirá información básica de usuario como su nombre, apellido, una dirección de correo electrónica válida, una contraseña (de 8 caracteres mínimo) que será utilizada para su proceso de autenticación, y su fecha de nacimiento, la cual que es necesaria para validar si tiene la edad mínima para utilizar las funcionalidades de la plataforma (16 años). 
 
 Al presionar el botón “Siguiente” será registrado, autenticado automáticamente en la plataforma y redirigido a la página de edición de perfil de usuario. (**Ver [Edición de perfil de usuario](https://github.com/WorKn/WorKn_Frontend/wiki/Edici%C3%B3n-de-perfil-de-usuario) para más detalles**). Y para continuar con el proceso de crear su organización o empresa deberá acceder al apartado de Manejar Organización. **(Ver [Manejo de organización](https://github.com/WorKn/WorKn_Frontend/wiki/Manejo-de-organizaci%C3%B3n) para más detalles)**
+
+### Registro con Google
+
+Alternamente, puede registrar su usuario utilizando cómo método de autenticación su cuenta de Google. Esto servirá para posteriormente poder acceder a la plataforma por este medio.
+
+1. Primero, haga clic en el botón de "Acceda con Google":
+
+<p align="center">
+  <img src="https://i.imgur.com/rAcmBFL.png" alt="img" width="500"/>
+</p>
+
+2. Seleccione el tipo de usuario "Empresa":
+
+<p align="center">
+  <img src="https://i.imgur.com/Ac5HNMU.png" alt="img" width="500"/>
+</p>
+
+3. Seleccione la cuenta con la cuál desee completar el proceso de autenticación:
+
+<p align="center">
+  <img src="https://i.imgur.com/1KfzUZF.png" alt="img" width="700"/>
+</p>
+
+4. Coloque la información faltante, en este caso su fecha de nacimiento, y presione el botón "Siguiente":
+
+<p align="center">
+  <img src="https://i.imgur.com/mqo5XPn.png" alt="img" width="900"/>
+</p>
 
 ## Miembro de organización
 
